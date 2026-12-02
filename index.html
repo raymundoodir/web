@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr Sekoo | Creador de Contenido y Desarrollador de Software</title>
+<meta name="description" content="Portafolio de Mr Sekoo: desarrollo de software, videojuegos y contenido gaming sobre dinosaurios.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio">Mr</a>
+  <div class="menu">
+    <a href="#inicio">Inicio</a><a href="#software">Software</a><a href="#gamedev">Game Dev y 3D</a><a href="#arte">Arte</a><a href="#gaming">Gaming</a><a href="#contacto">Redes</a>
+  </div>
+</div></nav>
+
+<header id="inicio">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="tag">Creador de Contenido y Desarrollador de Software</p>
+    <h1>Mr <span>Sekoo </span></h1>
+    <p class="sub">Desarrollador de Software, Juego en desarrollo y Creador de Contenido</p>
+    <div class="btns">
+      <a class="btn main" href="#software">Ver proyectos</a>
+      <a class="btn" href="#gamedev">Mi juego en Roblox</a>
+      <a class="btn" href="#arte">Galería</a>
+      <a class="btn" href="#gaming">YouTube</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="software">
+  <h2 class="reveal">Proyectos de software y sistemas</h2>
+  <p class="lead reveal">Infraestructura, desarrollo web y automatización.</p>
+  <div class="grid">
+    <article class="card reveal">
+      <p class="kind">Infraestructura híbrida</p><h3>Roll center</h3>
+      <p>Proyecto académico en equipo de Sistemas Operativos: infraestructura para la empresa Roll center.</p>
+      <div class="chips"><span class="chip">Proxmox VE</span><span class="chip">Debian 13</span><span class="chip">Samba</span></div>
+    </article>
+    <article class="card reveal">
+      <p class="kind">Desarrollo web</p><h3>Web y programación</h3>
+      <p>Páginas y ejercicios de programación estructurada, con interfaces, funciones y lógica.</p>
+      <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">TypeScript</span><span class="chip">Python</span></div>
+    </article>
+    <article class="card reveal">
+      <p class="kind">Automatización</p><h3>Video con Remotion</h3>
+      <p>Creación automatizada de videos a partir de código.</p>
+      <div class="chips"><span class="chip">Remotion</span><span class="chip">FFmpeg</span><span class="chip">Node.js</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="gamedev">
+  <h2 class="reveal">Game Dev</h2>
+  <p class="lead reveal">Mi juego de carreras cyberpunk en Roblox Studio, en desarrollo. Toca un vehículo para explorarlo.</p>
+  <div class="reveal">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="show" id="show" role="tabpanel">
+      <div class="stage"><svg id="car" viewBox="0 0 520 200" role="img"></svg></div>
+      <div class="card">
+        <p class="kind" id="vRole"></p><h3 id="vName"></h3><p id="vDesc"></p>
+        <div id="vStats"></div>
+        <p class="note">Perfiles y valores de muestra; el juego sigue en desarrollo.</p>
+      </div>
+    </div>
+  </div>
+  <h3 class="sech reveal">Modelos 3D en Blender</h3>
+  <div class="grid" id="models"></div>
+</section>
+
+<section id="arte">
+  <h2 class="reveal">Arte conceptual</h2>
+  <p class="lead reveal">Ilustraciones y diseño de criaturas y dinosaurios.</p>
+  <div class="grid" id="gallery"></div>
+</section>
+
+<section id="gaming">
+  <h2 class="reveal">Zona gaming</h2>
+  <p class="lead reveal">Supervivencia prehistórica y simuladores.</p>
+  <div class="card yt reveal">
+    <div><p class="kind">YouTube</p><h3>Sekoo (@Mr.Sekooo)</h3><p>Videos y Shorts de juegos de dinosaurios.</p></div>
+    <a class="btn main" data-link="youtube">Ver el canal</a>
+  </div>
+  <div class="games" id="games"></div>
+</section>
+</main>
+
+<footer id="contacto"><div class="wrap">
+  <h3>Conectemos</h3>
+  <div class="btns">
+    <a class="btn" data-link="github">GitHub</a>
+    <a class="btn" data-link="youtube">YouTube</a>
+    <a class="btn" data-link="discord">Discord</a>
+  </div>
+  <p>© <span id="year"></span> Mr Sekoo </p>
+</div></footer>
+
+<dialog id="zoom" aria-label="Imagen ampliada"><img alt=""></dialog>
+
+<script src="java.js"></script>
+</body>
+</html>
